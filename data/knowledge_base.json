@@ -1,0 +1,106 @@
+{
+  "company": {
+    "name": "Byte to Code",
+    "tagline": "Industry-level skills, real-life projects, and career guidance",
+    "description": "Byte to Code is a tech-learning platform that prepares students for the professional world through industry-level skill development, real-life projects, and career guidance.",
+    "contact": {
+      "whatsapp_general": "+8801560047724",
+      "syllabus_link": "https://bit.ly/4mATbUF",
+      "demo_class_link": "https://bit.ly/3Q9vwyu"
+    }
+  },
+
+  "faqs": [
+    {
+      "id": "faq_001",
+      "category": "general",
+      "question": "What is Byte to Code? Tell me about your platform. Byte to Code কী? তোমাদের সম্পর্কে বলো। byte to code ki?",
+      "answer": "Byte to Code is a tech-learning platform that prepares students for the professional world through industry-level skill development, real-life projects, and career guidance. We focus on hands-on learning that helps you build a strong portfolio and become job-ready."
+    },
+    {
+      "id": "faq_002",
+      "category": "general",
+      "question": "How can I contact you? What is your WhatsApp number? কীভাবে যোগাযোগ করবো? তোমাদের হোয়াটসঅ্যাপ নম্বর কী? contact number ki? jogajog kivabe korbo?",
+      "answer": "You can reach us on WhatsApp at +8801560047724 for any inquiries about courses, enrollment, or general questions."
+    },
+    {
+      "id": "faq_003",
+      "category": "general",
+      "question": "Can I see the syllabus or attend a demo class? সিলেবাস দেখতে পারি? ডেমো ক্লাস আছে? syllabus dekhte chai. demo class ache?",
+      "answer": "Yes! You can check the full syllabus here: https://bit.ly/4mATbUF and join a demo class here: https://bit.ly/3Q9vwyu"
+    },
+    {
+      "id": "faq_004",
+      "category": "courses",
+      "question": "What courses do you offer? What can I learn? তোমাদের কী কী কোর্স আছে? কী শিখতে পারবো? ki ki course ache? ki shikhte parbo?",
+      "answer": "We offer a Data Science & Machine Learning course, taught by Tonmoy Reza (Machine Learning Engineer at Pathao). It takes you from absolute basics to advanced level, covering Python, data analysis, machine learning algorithms, 5 practical industry projects, and research paper writing with publication support."
+    },
+    {
+      "id": "faq_005",
+      "category": "courses",
+      "question": "Who is the mentor or instructor? মেন্টর কে? কে শেখাবে? ক্লাস কে নিবে? mentor ke? ke porabe?",
+      "answer": "The course is mentored by Tonmoy Reza, a Machine Learning Engineer at Pathao. He teaches everything hands-on, so you learn from real industry experience."
+    },
+    {
+      "id": "faq_006",
+      "category": "courses",
+      "question": "What topics are covered in the Data Science and Machine Learning course? কোর্সে কী কী টপিক শেখানো হয়? কোর্সে কী থাকছে? course e ki ki thakche? ki ki porano hobe?",
+      "answer": "The course covers: basic Python, data analysis, machine learning algorithms, 5 practical industry projects, and research paper writing with publication support. It's designed to take you from beginner to advanced level."
+    },
+    {
+      "id": "faq_007",
+      "category": "courses",
+      "question": "What is included in the course? What do I get? কোর্সে কী কী সুবিধা পাবো? কী কী থাকছে? course e ki ki pabo? koto gulo class?",
+      "answer": "You get: 30+ live classes on Google Meet, lifetime access to class recordings, research paper publication and collaboration support, job placement guidelines, and a certificate. Everything is designed to make you job-ready."
+    },
+    {
+      "id": "faq_008",
+      "category": "courses",
+      "question": "How are the classes conducted? What if I miss a class? Will I get recordings? ক্লাস কীভাবে হবে? ক্লাস মিস করলে কী হবে? রেকর্ডিং পাবো? class kivabe hobe? class miss korle ki hobe? recording pabo?",
+      "answer": "All classes are fully live on Google Meet. Every class is recorded and you get lifetime access to the recordings, so there's no worry if you miss a class — you can always catch up."
+    },
+    {
+      "id": "faq_009",
+      "category": "courses",
+      "question": "I am a non-CSE student or a complete beginner. Can I do this course? আমি নন-সিএসই বা একদম বিগিনার, আমি কি পারবো? ami beginner, parbo ki? non-cse hole hobe?",
+      "answer": "Absolutely yes! The course starts from the very basics. Plus, your mentor is Tonmoy Reza, an ML Engineer at Pathao, who will teach you everything hands-on. No prior background is needed."
+    },
+    {
+      "id": "faq_010",
+      "category": "courses",
+      "question": "Are there job opportunities after completing this course? Will I get a certificate? কোর্স শেষে কি জব পাবো? সার্টিফিকেট দেওয়া হয়? course sesh e job pabo? certificate dey?",
+      "answer": "Yes! We provide dedicated job placement support and a certificate with the course. The 5 real-industry projects will also strengthen your portfolio, making you more attractive to employers."
+    },
+    {
+      "id": "faq_011",
+      "category": "enrollment",
+      "question": "How do I enroll? What is the enrollment process? How to join? কীভাবে ভর্তি হবো? ভর্তির নিয়ম কী? কীভাবে জয়েন করবো? kivabe vorti hobo? enroll kivabe korbo?",
+      "answer": "Enrollment is simple: (1) Send Money via bKash/Nagad/Rocket to the payment number (please ask for the current price and payment number). (2) After paying, message us your Transaction ID (TxID), name, and number on WhatsApp. (3) Our team will verify and add you to the secret batch group, confirming your seat."
+    },
+    {
+      "id": "faq_012",
+      "category": "payment",
+      "question": "How can I pay? What payment methods do you accept? কীভাবে পেমেন্ট করবো? কোন মাধ্যমে টাকা দিবো? payment kivabe korbo? bkash e dewa jabe?",
+      "answer": "You can pay via bKash, Nagad, or Rocket using 'Send Money'. After paying, send us your Transaction ID (TxID) along with your name and number on WhatsApp. (Please refer to the current payment details for the exact number and amount.)"
+    },
+    {
+      "id": "faq_013",
+      "category": "payment",
+      "question": "Can I pay in installments? কিস্তিতে টাকা দেওয়া যাবে? একসাথে না দিয়ে ভাগে দিতে পারবো? kistite dewa jabe? installment ache?",
+      "answer": "Yes! You can confirm your seat with a partial payment and pay the remaining amount next month. (Please refer to the current installment details for exact amounts.)"
+    },
+    {
+      "id": "faq_014",
+      "category": "general",
+      "question": "Where is your office? Can I visit? Is it online or offline? তোমাদের অফিস কোথায়? সরাসরি আসতে পারি? অনলাইন না অফলাইন? office kothay? online na offline?",
+      "answer": "Our course is fully online — all classes are held live on Google Meet, so you can join comfortably from anywhere. There's no need to visit any physical office. Everything from enrollment to classes happens online."
+    },
+    {
+      "id": "faq_015",
+      "category": "courses",
+      "question": "What do I need to join? Any prerequisites? Do I need a laptop? কোর্স করতে কী লাগবে? আগে থেকে কিছু জানা লাগবে? ল্যাপটপ লাগবে? ki lagbe? laptop lagbe? age theke kichu jana lagbe?",
+      "answer": "You just need a laptop or computer with an internet connection. No prior programming knowledge is required — we start from the very basics with Python and gradually move forward. Anyone willing to learn can join!"
+    }
+
+  ]
+}

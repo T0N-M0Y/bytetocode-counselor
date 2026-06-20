@@ -1,0 +1,34 @@
+{
+  "last_updated": "2026-06-16",
+  "courses": [
+    {
+      "id": "course_ds_ml",
+      "name": "Data Science & Machine Learning",
+      "mentor": "Md Reja E Rabbi Tonmoy (Machine Learning Engineer, Pathao)",
+      "level": "Beginner to Advanced",
+      "status": "enrolling",
+      "start_date": "16 June, 2026",
+      "duration": "TBD",
+      "regular_price": 4599,
+      "offer": {
+        "active": true,
+        "name": "Early Bird Offer",
+        "offer_price": 3000,
+        "discount_percent": 35,
+        "deadline": "TBD",
+        "eligibility": "Students who book early within the offer period"
+      },
+      "installment": {
+        "available": true,
+        "minimum_to_reserve": 1000,
+        "details": "Pay a minimum of 1,000 BDT to confirm your seat, and pay the rest next month."
+      }
+    }
+  ],
+  "payment": {
+    "methods": ["bKash", "Nagad", "Rocket"],
+    "type": "Send Money",
+    "number": "01797441617",
+    "after_payment": "Send your Transaction ID (TxID), name, and number on WhatsApp to confirm."
+  }
+}
